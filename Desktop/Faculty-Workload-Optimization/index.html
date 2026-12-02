@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Faculty Workload Allocation</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1>Faculty Workload Allocation</h1>
+        <p>Operations Research – Assignment Problem</p>
+    </header>
+
+    <div class="container">
+
+        <h2>Assignment Problem Solver</h2>
+
+        <p>
+            Enter the allocation cost matrix to find
+            the optimal faculty duty assignment.
+        </p>
+
+        <div class="input-section">
+
+            <label>Number of Faculty Members:</label>
+
+            <input type="number" id="facultyCount"
+                   min="2" max="10" value="4">
+
+            <button onclick="generateMatrix()">
+                Generate Cost Matrix
+            </button>
+
+        </div>
+
+        <div id="matrixSection"></div>
+
+        <div id="result"></div>
+
+    </div>
+
+    <footer>
+        <p>CA-3 Mathematics Project | Operations Research</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
